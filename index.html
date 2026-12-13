@@ -858,6 +858,7 @@
         <div class="share-title" data-i18n="share.title">결과 공유하기</div>
         <div class="share-btns">
           <button class="share-btn share-download" id="downloadCardBtn" onclick="downloadStoryCard()" data-i18n="share.downloadCard">Save Story Card</button>
+          <button id="storyCardBtn" class="share-btn" data-story-tool="love-language" type="button" style="min-height:44px;background:linear-gradient(135deg,#ec4899,#8b5cf6);color:#fff;">Save 1080×1920 Story Card (PNG)</button>
           <button class="share-btn share-copy" onclick="copyLink()" data-i18n="share.copy">🔗 링크 복사</button>
           <button class="share-btn share-twitter" onclick="shareTwitter()" data-i18n="share.twitter">𝕏 트위터</button>
         </div>
@@ -1716,6 +1717,7 @@ if ('serviceWorker' in navigator) {
         });
       })();
     </script>
+    <script src="/portal/js/tool-story-card.js" defer></script>
     <script src="/portal/js/blog-monetization.js" defer></script>
 </body>
 </html>
