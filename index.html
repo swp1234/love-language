@@ -1639,7 +1639,7 @@ function syncLocalizedLinks() {
     const currentUrl = new URL(window.location.href);
     if (currentUrl.searchParams.get('lang') !== lang) {
       currentUrl.searchParams.set('lang', lang);
-      window.history.replaceState({}, '', currentUrl.pathname + '?' + currentUrl.searchParams.toString());
+      window.history.replaceState({}, '', currentUrl.pathname + '?' + currentUrl.searchParams.toString() + currentUrl.hash);
     }
   } catch (_) {}
 
@@ -1737,5 +1737,6 @@ if ('serviceWorker' in navigator) {
     </script>
     <script src="/portal/js/tool-story-card.js" defer></script>
     <script src="/portal/js/blog-monetization.js" defer></script>
+    <script src="/portal/js/viral-challenge-bar.js" defer></script>
 </body>
 </html>
