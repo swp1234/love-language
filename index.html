@@ -95,21 +95,39 @@
   </script>
   <style>
     :root {
-      --primary: #e91e8c;
-      --primary-light: #f06292;
-      --primary-dark: #c2185b;
-      --bg: #0d0d0d;
-      --bg2: #111117;
-      --surface: rgba(255,255,255,0.05);
-      --surface2: rgba(255,255,255,0.08);
-      --surface3: rgba(255,255,255,0.12);
-      --text: #f0f0f0;
-      --text-muted: #aaa;
-      --border: rgba(255,255,255,0.1);
-      --border2: rgba(255,255,255,0.15);
-      --glow: rgba(233,30,140,0.3);
-      --glow2: rgba(233,30,140,0.5);
-      --radius: 16px;
+      --primary: #6242AD;
+      --primary-light: #7B5CC4;
+      --primary-dark: #503496;
+      --bg: #FBFAF5;
+      --bg2: #F3F0E8;
+      --surface: #FFFFFF;
+      --surface2: #F5F2EB;
+      --surface3: #EBE7DE;
+      --text: #242039;
+      --text-muted: #5C586A;
+      --border: #E4E1D8;
+      --border2: #D8D4C9;
+      --glow: rgba(98, 66, 173, 0.18);
+      --glow2: rgba(98, 66, 173, 0.3);
+      --radius: 20px;
+    }
+    .d-char-badge {
+      width: 100%;
+      max-width: 360px;
+      margin: 0 auto 16px;
+      padding: 16px;
+      border-radius: 24px;
+      background: #FFE1D3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 26px rgba(36, 32, 57, 0.05);
+    }
+    .d-char-badge img {
+      width: 112px;
+      height: 102px;
+      object-fit: contain;
+      display: block;
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -150,7 +168,7 @@
 
     header {
       text-align: center;
-      padding: 40px 20px 16px;
+      padding: 64px 20px 16px;
       width: 100%;
       max-width: 640px;
     }
@@ -587,7 +605,7 @@
       .intro-cards { grid-template-columns: 1fr; }
       .nav-btns { flex-direction: column; }
       .scenario-card { padding: 22px 14px 18px; }
-      header { padding: 28px 16px 12px; }
+      header { padding: 64px 16px 12px; }
       .rank-text { font-size: 13px; }
       .rank-item { padding: 12px 10px; gap: 8px; }
     }
@@ -746,7 +764,7 @@
     <link rel="dns-prefetch" href="https://www.googletagmanager.com">
     <link rel="stylesheet" href="/portal/css/blog-monetization.css">
     <link rel="apple-touch-icon" href="https://dopabrain.com/portal/icon-512.png">
-    <meta name="theme-color" content="#0f172a">
+    <meta name="theme-color" content="#FBFAF5">
 </head>
 <body>
 <a href="#main-content" class="skip-link" data-i18n="accessibility.skipMain">본문으로 건너뛰기</a>
@@ -780,6 +798,7 @@
 
     <!-- Intro screen -->
     <section id="intro-screen" class="intro-section" aria-label="Intro">
+      <div class="d-char-badge"><img src="/portal/img/d/love.svg" alt="" width="112" height="102" decoding="async"></div>
       <div class="intro-cards">
         <div class="intro-card">
           <div class="intro-card-icon">💬</div>
