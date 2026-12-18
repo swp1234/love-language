@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-theme="light" data-dopabrain-theme="d">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -762,6 +762,10 @@
     <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
     <link rel="dns-prefetch" href="https://googleads.g.doubleclick.net">
     <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/love-d.css?v=20261218">
     <link rel="stylesheet" href="/portal/css/blog-monetization.css">
     <link rel="apple-touch-icon" href="https://dopabrain.com/portal/icon-512.png">
     <meta name="theme-color" content="#FBFAF5">
@@ -770,35 +774,76 @@
 <a href="#main-content" class="skip-link" data-i18n="accessibility.skipMain">본문으로 건너뛰기</a>
 <div id="app-loader"><div class="loader-heart">💗</div></div>
 
-<div class="lang-selector">
-  <button class="lang-btn" id="langBtn" aria-label="Language / 언어">🌐 <span id="currentLang">한국어</span></button>
-  <div class="lang-dropdown" id="langDropdown" role="menu">
-    <button class="lang-option" data-lang="ko" role="menuitem">🇰🇷 한국어</button>
-    <button class="lang-option" data-lang="en" role="menuitem">🇺🇸 English</button>
-    <button class="lang-option" data-lang="zh" role="menuitem">🇨🇳 中文</button>
-    <button class="lang-option" data-lang="hi" role="menuitem">🇮🇳 हिन्दी</button>
-    <button class="lang-option" data-lang="ru" role="menuitem">🇷🇺 Русский</button>
-    <button class="lang-option" data-lang="ja" role="menuitem">🇯🇵 日本語</button>
-    <button class="lang-option" data-lang="es" role="menuitem">🇪🇸 Español</button>
-    <button class="lang-option" data-lang="pt" role="menuitem">🇧🇷 Português</button>
-    <button class="lang-option" data-lang="id" role="menuitem">🇮🇩 Indonesia</button>
-    <button class="lang-option" data-lang="tr" role="menuitem">🇹🇷 Türkçe</button>
-    <button class="lang-option" data-lang="de" role="menuitem">🇩🇪 Deutsch</button>
-    <button class="lang-option" data-lang="fr" role="menuitem">🇫🇷 Français</button>
+<div class="love-shell">
+<header class="love-site-header">
+  <a href="/" class="love-brand" aria-label="DopaBrain Home">
+    <img src="/portal/img/d/logo.svg" alt="" class="love-brand-logo" width="34" height="34" decoding="async">
+    <span class="love-brand-name">DopaBrain</span>
+  </a>
+  <div class="love-header-actions">
+    <div class="lang-selector">
+      <button class="lang-btn" id="langBtn" type="button" aria-label="Language / 언어">🌐 <span id="currentLang">한국어</span></button>
+      <div class="lang-dropdown" id="langDropdown" role="menu">
+        <button class="lang-option" data-lang="ko" role="menuitem">🇰🇷 한국어</button>
+        <button class="lang-option" data-lang="en" role="menuitem">🇺🇸 English</button>
+        <button class="lang-option" data-lang="zh" role="menuitem">🇨🇳 中文</button>
+        <button class="lang-option" data-lang="hi" role="menuitem">🇮🇳 हिन्दी</button>
+        <button class="lang-option" data-lang="ru" role="menuitem">🇷🇺 Русский</button>
+        <button class="lang-option" data-lang="ja" role="menuitem">🇯🇵 日本語</button>
+        <button class="lang-option" data-lang="es" role="menuitem">🇪🇸 Español</button>
+        <button class="lang-option" data-lang="pt" role="menuitem">🇧🇷 Português</button>
+        <button class="lang-option" data-lang="id" role="menuitem">🇮🇩 Indonesia</button>
+        <button class="lang-option" data-lang="tr" role="menuitem">🇹🇷 Türkçe</button>
+        <button class="lang-option" data-lang="de" role="menuitem">🇩🇪 Deutsch</button>
+        <button class="lang-option" data-lang="fr" role="menuitem">🇫🇷 Français</button>
+      </div>
+    </div>
+    <a href="/portal/" class="love-all-link">전체 도구 ↗</a>
   </div>
-</div>
+</header>
 
-<main id="main-content" style="width:100%;display:flex;flex-direction:column;align-items:center;">
-  <header>
-    <h1 class="app-title" data-i18n="app.title">💗 사랑의 언어 테스트</h1>
-    <p class="app-subtitle" data-i18n="app.subtitle">우선순위를 정해 사랑 스타일을 발견하세요</p>
-  </header>
-
+<main id="main-content">
   <div class="container">
 
     <!-- Intro screen -->
     <section id="intro-screen" class="intro-section" aria-label="Intro">
-      <div class="d-char-badge"><img src="/portal/img/d/love.svg" alt="" width="112" height="102" decoding="async"></div>
+      <div class="love-intro-hero">
+        <div class="love-intro-copy">
+          <span class="love-kicker-pill">5가지 애정 표현 언어</span>
+          <h1 class="app-title" data-i18n="app.title">사랑의 언어 테스트</h1>
+          <p class="app-subtitle" data-i18n="app.subtitle">우선순위를 정해 사랑 스타일을 발견하세요</p>
+          <div class="how-section">
+            <div class="how-title" data-i18n="intro.howTitle">이렇게 진행돼요</div>
+            <div class="how-step"><span class="how-num">1</span><span data-i18n="intro.how1">시나리오를 읽으세요</span></div>
+            <div class="how-step"><span class="how-num">2</span><span data-i18n="intro.how2">5개 선택지를 드래그해 순서를 정하세요</span></div>
+            <div class="how-step"><span class="how-num">3</span><span data-i18n="intro.how3">1위 = 나에게 가장 중요한 것</span></div>
+          </div>
+          <button class="start-btn" id="startBtn" data-i18n="intro.start">Discover My Love Language - Free →</button>
+          <p class="intro-desc" data-i18n="intro.desc">8개 시나리오 · 드래그로 순위 매기기 · 약 3분</p>
+        </div>
+
+        <div class="love-peach-stage" aria-hidden="true">
+          <div class="love-stage-scene">
+            <svg class="love-stage-backdrop" viewBox="0 0 340 255" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="170" cy="128" r="100" fill="#FBFAF5" fill-opacity="0.76"/>
+              <circle cx="84" cy="64" r="24" fill="#E8E2F7" fill-opacity="0.92"/>
+              <circle cx="268" cy="176" r="28" fill="#D6EEE2" fill-opacity="0.92"/>
+              <path d="M56 172 Q108 148 164 166 T282 158" stroke="#E49678" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+              <path d="M254 44 L258 54 L268 58 L258 62 L254 72 L250 62 L240 58 L250 54 Z" fill="#FF95AF"/>
+              <circle cx="72" cy="194" r="6" fill="#FFCD45"/>
+            </svg>
+            <img src="/portal/img/d/love.svg" alt="" class="love-stage-char" width="174" height="160" decoding="async">
+          </div>
+          <div class="love-stage-pills">
+            <span class="love-stage-pill">💬 인정의 말</span>
+            <span class="love-stage-pill">🛠️ 봉사</span>
+            <span class="love-stage-pill">🎁 선물</span>
+            <span class="love-stage-pill">⏰ 시간</span>
+            <span class="love-stage-pill">🤗 스킨십</span>
+          </div>
+        </div>
+      </div>
+
       <div class="intro-cards">
         <div class="intro-card">
           <div class="intro-card-icon">💬</div>
@@ -820,18 +865,11 @@
           <div class="intro-card-name" data-i18n="lang.time">함께하는 시간</div>
           <div class="intro-card-desc" data-i18n="lang.timeDesc">집중적인 관심과 함께하기</div>
         </div>
-        <div class="intro-card" style="grid-column:1/-1;">
+        <div class="intro-card">
           <div class="intro-card-icon">🤗</div>
           <div class="intro-card-name" data-i18n="lang.touch">신체 접촉</div>
           <div class="intro-card-desc" data-i18n="lang.touchDesc">포옹, 손잡기, 스킨십</div>
         </div>
-      </div>
-
-      <div class="how-section">
-        <div class="how-title" data-i18n="intro.howTitle">이렇게 진행돼요</div>
-        <div class="how-step"><span class="how-num">1</span><span data-i18n="intro.how1">시나리오를 읽으세요</span></div>
-        <div class="how-step"><span class="how-num">2</span><span data-i18n="intro.how2">5개 선택지를 드래그해 순서를 정하세요</span></div>
-        <div class="how-step"><span class="how-num">3</span><span data-i18n="intro.how3">1위 = 나에게 가장 중요한 것</span></div>
       </div>
 
       <!-- Result Preview Carousel -->
@@ -843,9 +881,6 @@
           <div class="carousel-item" data-i18n="engage.result4">⏰ Quality Time -- Undivided Attention</div>
         </div>
       </div>
-
-      <p class="intro-desc" data-i18n="intro.desc">8개 시나리오 · 드래그로 순위 매기기 · 약 3분</p>
-      <button class="start-btn btn-pulse" id="startBtn" data-i18n="intro.start">Discover My Love Language - Free →</button>
     </section>
 
     <!-- Quiz screen -->
@@ -954,10 +989,11 @@
     <div class="cross-promo-section" id="crossPromoContainer"></div>
   </div>
 </main>
+</div>
 
 <!-- About Section -->
 <section class="about-section collapsible-section" id="about-section">
-  <details open>
+  <details>
     <summary data-i18n="about.toggle">About the Love Language Test</summary>
     <div class="about-content">
       <h2 data-i18n="about.heading1">How the Drag-and-Rank Format Works</h2>

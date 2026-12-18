@@ -1,7 +1,8 @@
-const CACHE_NAME = 'love-language-v6-bridge225-storycard';
+const CACHE_NAME = 'love-language-v7-option-d';
 const STATIC = [
   '/love-language/',
   '/love-language/index.html',
+  '/love-language/css/love-d.css',
   '/love-language/js/i18n.js',
   '/love-language/js/locales/ko.json',
   '/love-language/js/locales/en.json'
