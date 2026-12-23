@@ -1,4 +1,4 @@
-const CACHE_NAME = 'love-language-v9-option-d';
+const CACHE_NAME = 'love-language-v10-option-d';
 const STATIC = [
   '/love-language/',
   '/love-language/index.html',
