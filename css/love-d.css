@@ -685,3 +685,13 @@ html[data-dopabrain-theme="d"] .db-vc-btn.is-primary {
         padding: 20px 16px !important;
     }
 }
+
+/* Phones: keep the start button inside the first screen */
+@media (max-width: 600px) {
+    .love-intro-hero { gap: 16px; padding-top: 0; }
+    .love-peach-stage { padding: 12px; }
+    .love-stage-scene { max-width: 150px; }
+    .love-stage-char { width: 84px; height: 78px; }
+    .love-stage-pills { display: none; }
+    .love-header-actions #currentLang { display: none; }
+}

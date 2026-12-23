@@ -83,6 +83,8 @@
           const val = this.t(key);
           if (val !== key) el.placeholder = val;
         });
+        const langLabel = document.getElementById('currentLang');
+        if (langLabel) langLabel.textContent = this.getLanguageName(this.currentLang);
         const titleVal = this.t('meta.title');
         if (titleVal !== 'meta.title') document.title = titleVal;
         const meta = document.querySelector('meta[name="description"]');

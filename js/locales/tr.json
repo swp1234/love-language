@@ -8,7 +8,9 @@
   },
   "app": {
     "title": "Aşk Dili Testi",
-    "subtitle": "Öncelikleri sırala ve sevgi stilini keşfet"
+    "subtitle": "Öncelikleri sırala ve sevgi stilini keşfet",
+    "allTools": "Tümü ↗",
+    "kicker": "Sevgiyi ifade etmenin 5 yolu"
   },
   "lang": {
     "words": "Onaylayan Sözler",

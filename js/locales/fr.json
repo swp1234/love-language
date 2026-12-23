@@ -8,7 +8,9 @@
   },
   "app": {
     "title": "Test des Langages de l'Amour",
-    "subtitle": "Classez vos priorités pour découvrir comment vous aimez"
+    "subtitle": "Classez vos priorités pour découvrir comment vous aimez",
+    "allTools": "Tout voir ↗",
+    "kicker": "5 façons d'exprimer l'amour"
   },
   "lang": {
     "words": "Paroles Valorisantes",

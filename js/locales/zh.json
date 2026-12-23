@@ -8,7 +8,9 @@
   },
   "app": {
     "title": "爱情语言测试",
-    "subtitle": "排序发现你的爱情方式"
+    "subtitle": "排序发现你的爱情方式",
+    "allTools": "全部工具 ↗",
+    "kicker": "5种爱的表达方式"
   },
   "lang": {
     "words": "肯定的言辞",

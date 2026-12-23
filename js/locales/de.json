@@ -8,7 +8,9 @@
   },
   "app": {
     "title": "Liebessprachen-Test",
-    "subtitle": "Sortiere nach Priorität und entdecke deinen Liebesstil"
+    "subtitle": "Sortiere nach Priorität und entdecke deinen Liebesstil",
+    "allTools": "Alle Tools ↗",
+    "kicker": "5 Arten, Liebe zu zeigen"
   },
   "lang": {
     "words": "Worte der Wertschätzung",

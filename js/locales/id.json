@@ -8,7 +8,9 @@
   },
   "app": {
     "title": "Tes Bahasa Cinta",
-    "subtitle": "Urutkan prioritas untuk menemukan gaya cintamu"
+    "subtitle": "Urutkan prioritas untuk menemukan gaya cintamu",
+    "allTools": "Semua ↗",
+    "kicker": "5 cara mengungkapkan cinta"
   },
   "lang": {
     "words": "Kata-kata Penegasan",

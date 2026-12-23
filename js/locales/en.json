@@ -8,7 +8,9 @@
   },
   "app": {
     "title": "Love Language Test",
-    "subtitle": "Rank what matters most to discover how you love"
+    "subtitle": "Rank what matters most to discover how you love",
+    "allTools": "All tools ↗",
+    "kicker": "5 ways of expressing love"
   },
   "lang": {
     "words": "Words of Affirmation",

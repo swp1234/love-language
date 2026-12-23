@@ -8,7 +8,9 @@
   },
   "app": {
     "title": "Test de Lenguaje del Amor",
-    "subtitle": "Ordena por prioridad para descubrir cómo amas"
+    "subtitle": "Ordena por prioridad para descubrir cómo amas",
+    "allTools": "Ver todo ↗",
+    "kicker": "5 formas de expresar amor"
   },
   "lang": {
     "words": "Palabras de Afirmación",
