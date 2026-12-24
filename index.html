@@ -1677,7 +1677,8 @@ function initRelatedTracking() {
 // ============================================================
 // App loader
 // ============================================================
-window.addEventListener('load', () => {
+// Not on window load: that waits for ad, font and analytics files, which may never answer in some countries.
+document.addEventListener('DOMContentLoaded', () => {
   syncLocalizedLinks();
   initRelatedTracking();
   setTimeout(() => {
