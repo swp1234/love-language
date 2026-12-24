@@ -1417,10 +1417,7 @@ function showResult() {
   if (typeof gtag !== 'undefined') {
     gtag('event', 'test_complete', {
       app_name: 'love-language',
-      event_category: 'love_language',
-      result_type: primary,
-      primary_language: primary,
-      secondary_language: secondary
+      event_category: 'love_language'
     });
   }
 
@@ -1534,7 +1531,6 @@ function downloadStoryCard() {
   if (typeof gtag !== 'undefined') {
     gtag('event', 'save_image', {
       app_name: 'love-language',
-      result_type: state.primary,
       save_surface: 'result_story_1080x1920'
     });
   }
