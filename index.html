@@ -5,18 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title data-i18n="meta.title">Love Language Test | Discover Your Love Style - DopaBrain</title>
   <meta name="description" data-i18n="meta.description" content="Discover your primary love language by ranking what matters most. Drag and rank 5 love language options across 8 real-life scenarios.">
-    <meta name="dateModified" content="2026-11-15">
+    <meta name="dateModified" content="2026-12-30">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta property="og:title" content="Love Language Test | Discover Your Love Style - DopaBrain">
-  <meta property="og:description" content="Rank five love languages across 8 everyday relationship situations to see which gestures matter most to you. About 3 minutes, free, no sign-up.">
-  <meta property="og:image" content="https://dopabrain.com/portal/img/og/love-language.png">
+  <meta property="og:description" content="Discover your primary love language by ranking what matters most. Drag and rank 5 love language options across 8 real-life scenarios.">
+  <meta property="og:image" content="https://dopabrain.com/portal/img/share/love-language.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:url" content="https://dopabrain.com/love-language/">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/love-language.png">
+  <meta name="twitter:title" content="Love Language Test | Discover Your Love Style - DopaBrain">
+  <meta name="twitter:description" content="Discover your primary love language by ranking what matters most. Drag and rank 5 love language options across 8 real-life scenarios.">
+  <meta name="twitter:image" content="https://dopabrain.com/portal/img/share/love-language.png">
   <link rel="manifest" href="manifest.json">
   <link rel="canonical" href="https://dopabrain.com/love-language/">
 <link rel="alternate" hreflang="en" href="https://dopabrain.com/love-language/">
@@ -36,6 +38,7 @@
   "@type": "WebApplication",
   "name": "Love Language Test",
   "url": "https://dopabrain.com/love-language/",
+  "image": "https://dopabrain.com/portal/img/share/love-language.png",
   "description": "Discover your primary love language across Chapman's 5 Love Languages through scenario ranking.",
   "applicationCategory": "LifestyleApplication",
   "operatingSystem": "Any",
@@ -714,7 +717,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="css/love-d.css?v=20261223">
+    <link rel="stylesheet" href="css/love-d.css?v=20261230b">
     <link rel="stylesheet" href="/portal/css/blog-monetization.css">
     <link rel="apple-touch-icon" href="https://dopabrain.com/portal/icon-512.png">
     <meta name="theme-color" content="#FBE3E7">
@@ -764,14 +767,14 @@
           <span class="love-kicker-pill" data-i18n="app.kicker">5 ways of expressing love</span>
           <h1 class="app-title" data-i18n="app.title">Love Language Test</h1>
           <p class="app-subtitle" data-i18n="app.subtitle">Rank what matters most to discover how you love</p>
+          <button class="start-btn" id="startBtn" data-i18n="intro.start">Start the Test →</button>
+          <p class="intro-desc" data-i18n="intro.desc">8 scenarios · drag to rank · about 3 minutes</p>
           <div class="how-section">
             <div class="how-title" data-i18n="intro.howTitle">How it works</div>
             <div class="how-step"><span class="how-num">1</span><span data-i18n="intro.how1">Read each scenario</span></div>
             <div class="how-step"><span class="how-num">2</span><span data-i18n="intro.how2">Drag the 5 options into your preferred order</span></div>
             <div class="how-step"><span class="how-num">3</span><span data-i18n="intro.how3">1st place = most important to you</span></div>
           </div>
-          <button class="start-btn" id="startBtn" data-i18n="intro.start">Start the Test →</button>
-          <p class="intro-desc" data-i18n="intro.desc">8 scenarios · drag to rank · about 3 minutes</p>
         </div>
 
         <div class="love-peach-stage" aria-hidden="true">
@@ -976,8 +979,19 @@
   <a href="/portal/">DopaBrain</a> · <a href="/portal/privacy-policy.html" data-i18n="footer.privacy">Privacy Policy</a> · <a href="/portal/about.html" data-i18n="footer.about">About</a>
 </footer>
 
-<script src="js/i18n.js" defer></script>
+<script src="/portal/js/save-share.js?v=3" defer></script>
+<script src="js/i18n.js?v=20261230" defer></script>
 <script>
+// The second tap of a double tap must not answer the next question or press what appears under the finger.
+(function (options) {
+  var last = null;
+  document.addEventListener('click', function (e) {
+    if (!e.isTrusted || !e.detail) return; // keyboard and scripts
+    var quick = last && e.timeStamp - last.time < 400 && Math.abs(e.clientX - last.x) < 30 && Math.abs(e.clientY - last.y) < 30;
+    if (quick && last.target.closest(options)) { e.preventDefault(); e.stopImmediatePropagation(); return; }
+    last = { time: e.timeStamp, x: e.clientX, y: e.clientY, target: e.target };
+  }, true);
+})('#startBtn, #confirmBtn');
 // ============================================================
 // Love Language Test — Drag-to-Rank Priority Sorting
 // 8 scenarios, 5 draggable cards each
@@ -1320,7 +1334,10 @@ document.getElementById('prevBtn').addEventListener('click', () => {
   }
 });
 
+let shownAt = 0; // a second tap must not rank the next situation
 document.getElementById('confirmBtn').addEventListener('click', () => {
+  if (Date.now() - shownAt < 350) return;
+  shownAt = Date.now();
   syncRankingFromDOM();
   if (currentScenario < SCENARIOS.length - 1) {
     currentScenario++;
@@ -1446,14 +1463,15 @@ function getShareUrl() {
   return 'https://dopabrain.com/love-language/?lang=' + encodeURIComponent(lang) + '&utm_source=share';
 }
 
-function copyLink() {
+async function copyLink() {
+  const button = document.querySelector('.share-copy');
   const url = getShareUrl();
-  if (navigator.clipboard) {
-    navigator.clipboard.writeText(url).then(() => {
-      alert(t('share.copied'));
-    }).catch(() => { prompt('Copy:', url); });
-  } else {
-    prompt('Copy:', url);
+  if (!await SaveShare.copy(url)) return;
+  if (button && !button.dataset.copied) {
+    const label = button.innerHTML;
+    button.dataset.copied = '1';
+    button.textContent = t('share.copied');
+    setTimeout(() => { button.innerHTML = label; delete button.dataset.copied; }, 1800);
   }
   if (typeof gtag !== 'undefined') {
     gtag('event', 'share', { app_name: 'love-language', share_channel: 'copy_link' });
@@ -1521,12 +1539,7 @@ function downloadStoryCard() {
   ctx.font = 'bold 30px sans-serif';
   ctx.fillText('dopabrain.com/love-language/', 540, 1760);
 
-  try {
-    const link = document.createElement('a');
-    link.download = 'love-language-' + state.primary + '.png';
-    link.href = canvas.toDataURL('image/png');
-    link.click();
-  } catch (e) {}
+  if (!SaveShare.download(SaveShare.png(canvas), 'love-language-' + state.primary + '.png')) return;
 
   if (typeof gtag !== 'undefined') {
     gtag('event', 'save_image', {

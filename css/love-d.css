@@ -695,3 +695,5 @@ html[data-dopabrain-theme="d"] .db-vc-btn.is-primary {
     .love-stage-pills { display: none; }
     .love-header-actions #currentLang { display: none; }
 }
+/* Phones up to 379 px: the logo stands for the name, so "All tools" fits. */
+@media (max-width: 379px) { .love-brand-name { display: none; } }
